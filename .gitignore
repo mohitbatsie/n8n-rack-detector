@@ -1,0 +1,12 @@
+# n8n runtime data
+n8n_data/
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+
+# Env
+.env

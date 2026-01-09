@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+numpy
+opencv-python
+matplotlib
+pillow
+pytesseract
+python-multipart
